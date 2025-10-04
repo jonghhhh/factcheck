@@ -1,0 +1,13 @@
+langchain
+langchain-google-genai
+langchain-community
+langgraph
+datasets
+pandas
+numpy
+scikit-learn
+sentence-transformers
+duckduckgo-search
+python-dotenv
+chromadb
+langchain-chroma
